@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Skyloft Banquet, The Place, Khayaban-e-Shaheen, DHA Phase 8, Karachi — compare the Main Hall (350–400 guests) and Mini Hall, capacities and packages for weddings and walima. Rated 4.4 from 135 Google reviews. Send a date enquiry on WhatsApp — book premium dates early, or ask about newly opened cancellation dates.">
+<meta name="description" content="Skyloft Banquet, The Place, Khayaban-e-Shaheen, DHA Phase 8, Karachi — compare the Main Hall (350–400 guests) and Mini Hall, capacities and packages for weddings and walima. Rated 4.4 from 135 Google reviews. Halls, capacities, packages, events and booking steps are all shown on this page — WhatsApp is only for confirming your date.">
 <link rel="icon" href="data:,">
 <title>Skyloft Banquet — DHA Phase 8, Karachi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -81,8 +81,8 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 }
 .logo b{font-size:21px;font-weight:800;line-height:1.05;display:block}
 .logo small{display:block;color:var(--orange2);font-size:10.5px;font-weight:800;letter-spacing:.24em;margin-top:2px}
-nav.main{display:flex;gap:22px}
-nav.main a{font-weight:600;font-size:15.5px;padding:6px 0}
+nav.main{display:flex;gap:16px}
+nav.main a{font-weight:600;font-size:15px;padding:6px 0;white-space:nowrap}
 nav.main a:hover{color:var(--orange2)}
 .header-cta{padding:13px 24px;font-size:15px;flex:none}
 .nav-toggle{
@@ -488,6 +488,41 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
 .wa-float:hover{transform:scale(1.08)}
 .wa-float svg{width:30px;height:30px}
 
+
+/* all-details section */
+.card-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px;color:#3E5E70;font-size:14px}
+.card-list li{display:flex;gap:9px}
+.card-list li::before{content:"✓";color:var(--orange2);font-weight:900;flex:none}
+.details-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.details-grid.two{grid-template-columns:1fr 1fr;margin-top:26px}
+.detail-card{background:var(--card);border:1px solid var(--peach);border-radius:26px;box-shadow:var(--shadow-sm);padding:30px 28px}
+.detail-card h3{font-size:21px;font-weight:800}
+.detail-card .d-sub{color:var(--orange2);font-weight:800;margin-top:6px;font-size:16px}
+.detail-card>p{color:var(--muted);font-size:14.5px;margin-top:10px}
+.dl{margin:18px 0 0;display:grid;gap:13px}
+.dl div{display:grid;gap:2px}
+.dl dt{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--orange2)}
+.dl dd{margin:0;color:#3E5E70;font-size:14.5px}
+.info-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px;color:#3E5E70;font-size:15px}
+.info-list li{display:flex;gap:11px}
+.info-list li::before{content:"✓";color:var(--orange2);font-weight:900;flex:none}
+.info-list b{color:var(--ink)}
+.details-subhead{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin:56px 0 8px}
+.details-subnote{color:var(--muted);max-width:720px;margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{background:var(--card);border:1px solid var(--peach);border-radius:24px;box-shadow:var(--shadow-sm);padding:26px 24px}
+.step .step-no{width:42px;height:42px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(46,107,143,.35)}
+.step h3{font-size:17px;font-weight:800;margin-top:16px}
+.step p{color:var(--muted);font-size:14px;margin-top:8px}
+.contact-strip{margin-top:26px;border-radius:26px;padding:34px;color:#fff;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px),linear-gradient(140deg,#1B3A4D,var(--maroon) 60%,#0B1A26);box-shadow:0 24px 48px rgba(16,32,48,.28)}
+.contact-strip h3{font-size:23px;font-weight:800}
+.contact-strip p{color:#F0E0C0;margin-top:10px;font-size:15px;max-width:760px}
+.contact-lines{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px;font-weight:700;font-size:15.5px}
+.contact-lines a{color:var(--amber)}
+.contact-lines a:hover{color:#fff}
+.footer-info{margin-top:24px;font-size:15px;color:#EFE3CC;max-width:360px}
+.footer-info a{color:var(--amber);font-weight:700}
+
 @media (max-width:1080px){
   nav.main{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;
     background:#F3FDFF;border-bottom:1px solid var(--peach);padding:14px 24px 20px;box-shadow:var(--shadow)}
@@ -501,7 +536,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
 }
 @media (max-width:860px){
   section{padding-top:64px}
-  .hero-panel,.offer-panel,.about-grid,.faq-grid,.book-card,.location-grid,.compare-grid,.pathway-grid{grid-template-columns:1fr}
+  .hero-panel,.offer-panel,.about-grid,.faq-grid,.book-card,.location-grid,.compare-grid,.pathway-grid,.details-grid,.details-grid.two,.steps{grid-template-columns:1fr}
   .pathway{padding:32px 26px}
   .hero-copy{padding:42px 30px}
   .hero-photo{min-height:340px}
@@ -541,7 +576,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
 </style>
 </head>
 <body>
-<div class="topbar">✨ Open daily 6:00 AM – 11:30 PM · Book premium dates early — or ask on WhatsApp about newly opened cancellation dates</div>
+<div class="topbar">✨ Open daily 6:00 AM – 11:30 PM · Halls, capacities, packages &amp; booking steps — all on this page below</div>
 
 <header class="site">
   <div class="wrap">
@@ -553,13 +588,14 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
       <a href="#home">Home</a>
       <a href="#compare">Compare</a>
       <a href="#halls">Halls</a>
+      <a href="#details">Details</a>
       <a href="#packages">Packages</a>
       <a href="#about">About</a>
       <a href="#gallery">Gallery</a>
       <a href="#faqs">FAQs</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="btn header-cta" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20check%20a%20date%20at%20Skyloft%20Banquet." target="_blank" rel="noopener">📲 WhatsApp Us</a>
+    <a class="btn header-cta" href="#book">Check a Date</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">☰</button>
   </div>
 </header>
@@ -582,7 +618,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
     <div class="hero-copy">
       <span class="hero-chip">✨ DHA Phase 8 · Karachi</span>
       <h2>Your Evening,<br><span class="orange">Beautifully Hosted!</span></h2>
-      <p>Skyloft Banquet — a main hall for grand celebrations and a mini hall for intimate gatherings, with decor and catering arranged around your occasion. Planning a walima months ahead? Compare both halls, capacities and packages below, then send your date enquiry straight to WhatsApp.</p>
+      <p>Skyloft Banquet — a main hall for grand celebrations and a mini hall for intimate gatherings, with decor and catering arranged around your occasion. Planning a walima months ahead? Compare both halls, capacities and packages below — everything is shown on this page, and WhatsApp is only for confirming your date at the end.</p>
       <a class="btn" href="#book">Check My Date <span class="arrow">→</span></a>
       <div class="hero-stats">
         <div><b>4.4 ★</b><span>135 Google reviews</span></div>
@@ -622,21 +658,25 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         <p class="compare-cap">350–400 guests<small>As listed on our page — confirmed on enquiry</small></p>
         <ul class="compare-list">
           <li>Best for weddings, walima and grand receptions</li>
-          <li>Package: hall with decor and catering planned around your evening</li>
-          <li>Price on enquiry, matched to your date and guest count</li>
+          <li>Rooftop setting with covered and open areas</li>
+          <li>Package built from: hall + stage &amp; decor styling + catering menu planning</li>
+          <li>Open daily 6:00 AM – 11:30 PM, wheelchair-accessible entrance</li>
+          <li>Final quote depends on your date, guest count, decor and catering choices — see the breakdown below</li>
         </ul>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20am%20planning%20ahead%20and%20would%20like%20to%20check%20a%20Main%20Hall%20date%20at%20Skyloft%20Banquet.%20Please%20share%20capacity%20and%20package%20details.">Check a Main Hall Date <span class="arrow">→</span></a>
+        <a class="btn" href="#details">See Main Hall Details <span class="arrow">↓</span></a>
       </article>
       <article class="compare-card">
         <span class="compare-tag gold">Mini Hall</span>
         <h3>Mini Hall</h3>
-        <p class="compare-cap">Capacity on enquiry<small>Share your guest count and we confirm the fit</small></p>
+        <p class="compare-cap">For intimate gatherings<small>Share your guest count in the form below and we confirm the fit</small></p>
         <ul class="compare-list">
-          <li>Best for nikkah and close-family gatherings</li>
-          <li>Package: hall with decor and catering planned around your evening</li>
-          <li>Price on enquiry, matched to your date and guest count</li>
+          <li>Best for nikkah, mehndi and close-family gatherings</li>
+          <li>A warmer, more personal hall for a smaller guest list</li>
+          <li>Package built from: hall + decor styling + catering menu planning</li>
+          <li>Open daily 6:00 AM – 11:30 PM, wheelchair-accessible entrance</li>
+          <li>Tell us your guest count in the booking form and we confirm the fit — final quote depends on date, guests, decor and catering</li>
         </ul>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20am%20planning%20ahead%20and%20would%20like%20to%20check%20a%20Mini%20Hall%20date%20at%20Skyloft%20Banquet.%20Please%20share%20capacity%20and%20package%20details.">Check a Mini Hall Date <span class="arrow">→</span></a>
+        <a class="btn" href="#details">See Mini Hall Details <span class="arrow">↓</span></a>
       </article>
       <article class="compare-card">
         <span class="compare-tag">Full Venue</span>
@@ -644,24 +684,26 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         <p class="compare-cap">Main + Mini Hall<small>For the biggest family evenings</small></p>
         <ul class="compare-list">
           <li>Best when one hall is not enough for your guest list</li>
-          <li>Package: both halls with decor and catering in one plan</li>
-          <li>Price on enquiry, matched to your date and guest count</li>
+          <li>Main Hall (350–400 guests) plus the Mini Hall, one address</li>
+          <li>Package built from: both halls + decor styling + catering menu planning in one plan</li>
+          <li>Open daily 6:00 AM – 11:30 PM, wheelchair-accessible entrance</li>
+          <li>Final quote depends on your date, guest count, decor and catering choices — see the breakdown below</li>
         </ul>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20am%20planning%20ahead%20and%20would%20like%20to%20check%20a%20Full%20Venue%20date%20at%20Skyloft%20Banquet.%20Please%20share%20capacity%20and%20package%20details.">Check a Full Venue Date <span class="arrow">→</span></a>
+        <a class="btn" href="#details">See Full Venue Details <span class="arrow">↓</span></a>
       </article>
     </div>
     <div class="pathway-grid">
       <article class="pathway early">
         <p class="p-label">Book early</p>
         <h3>Premium Dates Sell Before They Become Cancellations</h3>
-        <p>Weekend and wedding-season dates in DHA Phase 8 are taken months ahead. Send your date, hall and guest count now and your enquiry lands directly on our WhatsApp — we reply with availability and package details.</p>
+        <p>Weekend and wedding-season dates in DHA Phase 8 are taken months ahead. Compare the halls and packages on this page first, then send your date, hall and guest count with the booking form below — that final step lands on our WhatsApp so we can confirm availability.</p>
         <a class="btn" href="#book">Send a Date Enquiry <span class="arrow">→</span></a>
       </article>
       <article class="pathway late">
         <p class="p-label">Need a date soon?</p>
         <h3>Ask About Cancellation Dates</h3>
-        <p>Saw us filling cancellation dates on Instagram? When a date opens up, it goes quickly. Message us and we will tell you which newly opened dates are available for the main and mini halls.</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20let%20me%20know%20about%20any%20newly%20opened%20cancellation%20dates%20at%20Skyloft%20Banquet%20for%20the%20Main%20or%20Mini%20Hall.">Ask About Open Dates <span class="arrow">→</span></a>
+        <p>Saw us filling cancellation dates on Instagram? When a booked date opens up it is announced there and goes quickly. How cancellation dates work — and how to grab one — is explained in the details section below.</p>
+        <a class="btn" href="#cancellation">How Cancellation Dates Work <span class="arrow">↓</span></a>
       </article>
     </div>
   </div>
@@ -688,9 +730,10 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         <div class="card-body">
           <h3>Main Hall Celebration</h3>
           <p>The full Skyloft evening — stage, seating and celebration for your wedding or walima. Main hall 350–400 guests (as listed on their page) — confirm on enquiry. Concept image — real hall photo here.</p>
+          <ul class="card-list"><li>Main Hall for 350–400 guests</li><li>Stage, entrance and tables styled to your colours</li><li>Catering menu planned around your guests</li><li>Wedding or walima evening, planned end to end</li></ul>
           <div class="card-foot">
-            <span class="price">Price on enquiry<small>Packages shared on WhatsApp</small></span>
-            <a class="plus-btn" aria-label="Enquire about Main Hall on WhatsApp" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20the%20Main%20Hall%20package%20details%20for%20Skyloft%20Banquet.">+</a>
+            <span class="price">Quote depends on date &amp; guests<small>What affects the price — see Details below</small></span>
+            <a class="plus-btn" aria-label="See Main Hall package details on this page" href="#details">+</a>
           </div>
         </div>
       </article>
@@ -702,10 +745,11 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         </div>
         <div class="card-body">
           <h3>Mini Hall Gathering</h3>
-          <p>A warm, personal hall for nikkah and close-family gatherings. Mini hall capacity shared on enquiry. Concept image — real hall photo here.</p>
+          <p>A warm, personal hall for nikkah and close-family gatherings. Share your guest count below and we confirm the fit. Concept image — real hall photo here.</p>
+          <ul class="card-list"><li>Mini Hall for nikkah &amp; close-family events</li><li>Decor styled around your theme and colours</li><li>Catering menu planned around your guests</li><li>Personal, intimate setting in DHA Phase 8</li></ul>
           <div class="card-foot">
-            <span class="price">Price on enquiry<small>Packages shared on WhatsApp</small></span>
-            <a class="plus-btn" aria-label="Enquire about Mini Hall on WhatsApp" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20the%20Mini%20Hall%20package%20details%20for%20Skyloft%20Banquet.">+</a>
+            <span class="price">Quote depends on date &amp; guests<small>What affects the price — see Details below</small></span>
+            <a class="plus-btn" aria-label="See Mini Hall package details on this page" href="#details">+</a>
           </div>
         </div>
       </article>
@@ -718,9 +762,10 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         <div class="card-body">
           <h3>Full Venue Evening</h3>
           <p>Both halls together for the biggest family evenings, decor and catering included in the plan. Concept image — real photos here.</p>
+          <ul class="card-list"><li>Main Hall + Mini Hall together, one address</li><li>Decor across both halls in one theme</li><li>Catering planned for your full guest list</li><li>For the biggest family evenings</li></ul>
           <div class="card-foot">
-            <span class="price">Price on enquiry<small>Packages shared on WhatsApp</small></span>
-            <a class="plus-btn" aria-label="Enquire about Full Venue on WhatsApp" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20the%20Full%20Venue%20package%20details%20for%20Skyloft%20Banquet.">+</a>
+            <span class="price">Quote depends on date &amp; guests<small>What affects the price — see Details below</small></span>
+            <a class="plus-btn" aria-label="See Full Venue package details on this page" href="#details">+</a>
           </div>
         </div>
       </article>
@@ -740,7 +785,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
       <div class="offer-copy">
         <p class="deal">Date Enquiry ✨</p>
         <h3>Book Your Premium Date Early</h3>
-        <p>Tell us your date, hall and guest count on WhatsApp — we reply with availability and the package details for your evening.</p>
+        <p>Everything is on this page: compare the halls, see what each package includes and what affects the quote — then use the booking form at the end to confirm your date.</p>
         <div class="offer-points">
           <div><b>Main</b><span>Hall</span></div>
           <div><b>Mini</b><span>Hall</span></div>
@@ -762,8 +807,8 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
           <h3>Walima Reception</h3>
           <p>A gracious reception with room for every guest on your list.</p>
           <div class="mini-foot">
-            <span class="price">Price on enquiry</span>
-            <a class="arrow-btn" aria-label="Enquire about Walima on WhatsApp" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20Walima%20at%20Skyloft%20Banquet.">→</a>
+            <span class="price">Main Hall · 350–400 guests</span>
+            <a class="arrow-btn" aria-label="See walima details on this page" href="#details">→</a>
           </div>
         </div>
       </article>
@@ -774,8 +819,8 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
           <h3>Nikkah Gathering</h3>
           <p>Close family around you in the mini hall, personal from the start.</p>
           <div class="mini-foot">
-            <span class="price">Price on enquiry</span>
-            <a class="arrow-btn" aria-label="Enquire about Nikkah on WhatsApp" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20Nikkah%20at%20Skyloft%20Banquet.">→</a>
+            <span class="price">Mini Hall · intimate</span>
+            <a class="arrow-btn" aria-label="See nikkah details on this page" href="#details">→</a>
           </div>
         </div>
       </article>
@@ -786,8 +831,8 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
           <h3>Corporate &amp; Family</h3>
           <p>Dinners, launches and family celebrations hosted in DHA Phase 8.</p>
           <div class="mini-foot">
-            <span class="price">Price on enquiry</span>
-            <a class="arrow-btn" aria-label="Enquire about events on WhatsApp" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20hosting%20an%20event%20at%20Skyloft%20Banquet.">→</a>
+            <span class="price">Main or Mini Hall</span>
+            <a class="arrow-btn" aria-label="See event details on this page" href="#details">→</a>
           </div>
         </div>
       </article>
@@ -802,53 +847,178 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
       <div>
         <span class="eyebrow">🏛️ Our Halls</span>
         <h2>Halls &amp; <span class="orange">Celebrations</span></h2>
-        <p>Tap a category above or search — then hit + to enquire on WhatsApp.</p>
+        <p>Tap a category above or search — then hit + for the full details, right here on this page.</p>
       </div>
-      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20Skyloft%20Banquet%20hall%20and%20package%20details.">📲 Enquire (WhatsApp)</a>
+      <a class="btn" href="#details">📋 All Details</a>
     </div>
     <div class="card-grid four" id="hall-grid">
       <article class="card" data-cat="main events" data-search="main hall wedding grand celebration stage">
         <div class="card-photo"><span class="badge red">Main Hall</span><button class="heart" type="button" aria-label="Save Main Hall">♡</button><img src="" data-img="i1" alt="Concept image of the main wedding hall"></div>
         <div class="card-body"><h3>Main Hall</h3><p>Our principal hall for weddings and large celebrations — 350–400 guests, confirm on enquiry.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about Main Hall" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20Main%20Hall%20details%20for%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Main Hall · 350–400 guests</span><a class="plus-btn" aria-label="See Main Hall details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="mini events" data-search="mini hall intimate nikkah small gathering">
         <div class="card-photo"><span class="badge amber">Mini Hall</span><button class="heart" type="button" aria-label="Save Mini Hall">♡</button><img src="" data-img="i3" alt="Concept image of the mini hall"></div>
-        <div class="card-body"><h3>Mini Hall</h3><p>Warm and personal for smaller gatherings and nikkah. Capacity shared on enquiry.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about Mini Hall" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20Mini%20Hall%20details%20for%20Skyloft%20Banquet.">+</a></div></div>
+        <div class="card-body"><h3>Mini Hall</h3><p>Warm and personal for smaller gatherings and nikkah — share your guest count in the booking form and we confirm the fit.</p>
+          <div class="card-foot"><span class="price">Mini Hall · intimate gatherings</span><a class="plus-btn" aria-label="See Mini Hall details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="main events" data-search="walima reception dinner guests">
         <div class="card-photo"><span class="badge orange">Walima</span><button class="heart" type="button" aria-label="Save Walima">♡</button><img src="" data-img="i2" alt="Concept image of a walima reception"></div>
         <div class="card-body"><h3>Walima</h3><p>A gracious walima evening for your full guest list.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about Walima" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20Walima%20at%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Main Hall · 350–400 guests</span><a class="plus-btn" aria-label="See Walima details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="decor" data-search="decor stage flowers theme entrance tables lighting">
         <div class="card-photo"><span class="badge red">Decor</span><button class="heart" type="button" aria-label="Save Decor">♡</button><img src="" data-img="i4" alt="Concept image of wedding stage decor"></div>
         <div class="card-body"><h3>Decor &amp; Stage</h3><p>Stage, entrance and tables styled around your colours.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about decor" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20decor%20options%20for%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Stage · entrance · tables</span><a class="plus-btn" aria-label="See decor details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="catering" data-search="catering menu buffet food dinner">
         <div class="card-photo"><span class="badge amber">Catering</span><button class="heart" type="button" aria-label="Save Catering">♡</button><img src="" data-img="i5" alt="Concept image of a wedding catering buffet"></div>
         <div class="card-body"><h3>Catering</h3><p>A menu planned around your guests and your occasion.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about catering" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20please%20share%20catering%20options%20for%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Menu planned with you</span><a class="plus-btn" aria-label="See catering details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="events main" data-search="wedding baraat shaadi celebration">
         <div class="card-photo"><span class="badge orange">Wedding</span><button class="heart" type="button" aria-label="Save Wedding">♡</button><img src="" data-img="i0" alt="Concept image of a grand wedding hall"></div>
         <div class="card-body"><h3>Weddings</h3><p>The full Skyloft evening, planned with you end to end.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about weddings" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20wedding%20at%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Main Hall or Full Venue</span><a class="plus-btn" aria-label="See weddings details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="events mini" data-search="family birthday mehndi mayun gathering">
         <div class="card-photo"><span class="badge red">Family</span><button class="heart" type="button" aria-label="Save Family events">♡</button><img src="" data-img="i6" alt="Concept image of a family celebration hall"></div>
         <div class="card-body"><h3>Family Events</h3><p>Mehndi, birthdays and family evenings, hosted with care.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about family events" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20family%20event%20at%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Mini or Main Hall</span><a class="plus-btn" aria-label="See family events details on this page" href="#details">+</a></div></div>
       </article>
       <article class="card" data-cat="events main" data-search="corporate dinner launch company event">
         <div class="card-photo"><span class="badge amber">Corporate</span><button class="heart" type="button" aria-label="Save Corporate events">♡</button><img src="" data-img="i1" alt="Concept image of a hall set for a corporate dinner" style="object-position:center 30%"></div>
         <div class="card-body"><h3>Corporate Events</h3><p>Company dinners and launches in DHA Phase 8, Karachi.</p>
-          <div class="card-foot"><span class="price">Price on enquiry</span><a class="plus-btn" aria-label="Enquire about corporate events" target="_blank" rel="noopener" href="https://wa.me/923008250426?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20corporate%20event%20at%20Skyloft%20Banquet.">+</a></div></div>
+          <div class="card-foot"><span class="price">Main or Mini Hall</span><a class="plus-btn" aria-label="See corporate events details on this page" href="#details">+</a></div></div>
       </article>
     </div>
-    <p class="no-results" id="no-results">No matches — try “main hall”, “decor” or “catering”, or just ask us on WhatsApp. 📲</p>
+    <p class="no-results" id="no-results">No matches — try “main hall”, “decor” or “catering”, or browse all the details below. 📋</p>
+  </div>
+</section>
+
+
+<!-- ALL DETAILS -->
+<section id="details">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">📋 All the Details</span>
+      <h2>Everything You Need, <span class="orange">Right Here</span></h2>
+      <p>Halls, capacities, what each package includes, which hall suits your event, how booking works and how cancellation dates are filled — all on this page. Only two things cannot be fixed in advance: whether your exact date is still free, and your final quote, because both depend on your date and guest count. Those are confirmed at the very end, when you send the booking form.</p>
+    </div>
+
+    <div class="details-grid">
+      <article class="detail-card">
+        <h3>🏛️ Main Hall</h3>
+        <p class="d-sub">350–400 guests</p>
+        <dl class="dl">
+          <div><dt>Best for</dt><dd>Weddings, walima and grand receptions with a full guest list</dd></div>
+          <div><dt>Setting</dt><dd>Rooftop venue with covered and open areas at The Place, Khayaban-e-Shaheen, DHA Phase 8</dd></div>
+          <div><dt>Package includes</dt><dd>Hall, stage &amp; decor styling, and catering menu planning around your evening</dd></div>
+          <div><dt>Choose this if</dt><dd>Your guest list is large and you want the full Skyloft celebration</dd></div>
+        </dl>
+      </article>
+      <article class="detail-card">
+        <h3>🕊️ Mini Hall</h3>
+        <p class="d-sub">Intimate gatherings</p>
+        <dl class="dl">
+          <div><dt>Best for</dt><dd>Nikkah, mehndi and close-family gatherings</dd></div>
+          <div><dt>Setting</dt><dd>A warmer, more personal hall at the same DHA Phase 8 address</dd></div>
+          <div><dt>Package includes</dt><dd>Hall, decor styling, and catering menu planning around your evening</dd></div>
+          <div><dt>Choose this if</dt><dd>Your gathering is close family — share your guest count in the booking form and we confirm the fit</dd></div>
+        </dl>
+      </article>
+      <article class="detail-card">
+        <h3>✨ Full Venue</h3>
+        <p class="d-sub">Main + Mini Hall</p>
+        <dl class="dl">
+          <div><dt>Best for</dt><dd>The biggest family evenings, when one hall is not enough</dd></div>
+          <div><dt>Setting</dt><dd>Both halls together at one address — guests never split across venues</dd></div>
+          <div><dt>Package includes</dt><dd>Both halls, decor across the venue in one theme, and catering for your full guest list</dd></div>
+          <div><dt>Choose this if</dt><dd>Your list outgrows the Main Hall or you want separate spaces in one plan</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="details-grid two">
+      <article class="detail-card">
+        <h3>🎁 What a Package Is Built From</h3>
+        <ul class="info-list">
+          <li><span><b>Your hall</b> — Main Hall, Mini Hall, or both together</span></li>
+          <li><span><b>Decor &amp; stage</b> — stage, entrance and tables styled around your colours and theme</span></li>
+          <li><span><b>Catering</b> — a menu planned around your guests and your occasion</span></li>
+          <li><span><b>Your timing</b> — within opening hours, daily 6:00 AM – 11:30 PM</span></li>
+          <li><span><b>Accessible for everyone</b> — wheelchair-accessible entrance</span></li>
+        </ul>
+      </article>
+      <article class="detail-card">
+        <h3>🧾 What Affects Your Final Quote</h3>
+        <p>There is no single fixed price, because every evening is different. Your quote is worked out from:</p>
+        <ul class="info-list">
+          <li><span><b>Your date</b> — premium weekend and wedding-season dates go first</span></li>
+          <li><span><b>Your hall</b> — Main, Mini, or the full venue</span></li>
+          <li><span><b>Your guest count</b> — catering is planned per guest</span></li>
+          <li><span><b>Decor level</b> — stage, entrance, tables and theme</span></li>
+          <li><span><b>Catering choices</b> — the menu you pick for your guests</span></li>
+        </ul>
+        <p>Share those five things in the booking form below and the reply you get is your actual quote — nothing else is hidden behind a message.</p>
+      </article>
+    </div>
+
+    <h3 class="details-subhead">Which Hall for <span class="orange">Your Event?</span></h3>
+    <p class="details-subnote">A quick guide families use to shortlist — your guest count is the deciding factor.</p>
+    <div class="details-grid">
+      <article class="detail-card"><h3>💍 Wedding</h3><p class="d-sub">Main Hall or Full Venue</p><p>The full celebration — stage, seating and every guest on your list, 350–400 in the Main Hall, more with both halls.</p></article>
+      <article class="detail-card"><h3>🌙 Walima</h3><p class="d-sub">Main Hall</p><p>A gracious reception planned months ahead. Premium dates are taken early, so check yours while you are still comparing DHA venues.</p></article>
+      <article class="detail-card"><h3>🕊️ Nikkah</h3><p class="d-sub">Mini Hall</p><p>Close family around you in a warm, personal hall — decor and catering planned around a smaller gathering.</p></article>
+      <article class="detail-card"><h3>🌸 Mehndi &amp; Family</h3><p class="d-sub">Mini or Main Hall</p><p>Mehndi, birthdays and family evenings — Mini Hall for intimate lists, Main Hall when the whole family comes.</p></article>
+      <article class="detail-card"><h3>💼 Corporate</h3><p class="d-sub">Main or Mini Hall</p><p>Company dinners and launches in DHA Phase 8, Karachi — hall size matched to your guest count.</p></article>
+      <article class="detail-card"><h3>⭐ Rated 4.4 on Google</h3><p class="d-sub">135 reviews</p><p>Guests mention the ambience, the posh DHA Phase 8 location, the buffet and the rooftop view most.</p></article>
+    </div>
+
+    <h3 class="details-subhead">How Booking <span class="orange">Works</span></h3>
+    <p class="details-subnote">Four steps — the first two happen right here on this page.</p>
+    <div class="steps">
+      <article class="step"><span class="step-no">1</span><h3>Compare on this page</h3><p>Main Hall (350–400 guests), Mini Hall for intimate gatherings, or both — with packages and event guide above.</p></article>
+      <article class="step"><span class="step-no">2</span><h3>Fill the booking form</h3><p>Name, phone, event date, expected guests, hall and event type — plus any decor or catering wishes. No advance is needed just to enquire.</p></article>
+      <article class="step"><span class="step-no">3</span><h3>We confirm date &amp; quote</h3><p>The form opens WhatsApp with everything already written. We reply confirming whether your date is free and your final quote.</p></article>
+      <article class="step"><span class="step-no">4</span><h3>Celebrate</h3><p>Decor and catering are planned around your evening at The Place, Khayaban-e-Shaheen, DHA Phase 8, Karachi.</p></article>
+    </div>
+
+    <div class="details-grid two">
+      <article class="detail-card">
+        <h3>📍 Good to Know</h3>
+        <ul class="info-list">
+          <li><span><b>Address</b> — Skyloft Banquet, The Place, Khayaban-e-Shaheen, DHA Phase 8 Zone B, Karachi 75000, adjacent to Moin Khan Academy</span></li>
+          <li><span><b>Hours</b> — open daily 6:00 AM – 11:30 PM</span></li>
+          <li><span><b>Setting</b> — rooftop venue with covered and open areas</span></li>
+          <li><span><b>Access</b> — wheelchair-accessible entrance</span></li>
+          <li><span><b>Photos here</b> — labelled concept images; Skyloft's real hall photos will replace them</span></li>
+        </ul>
+      </article>
+      <article class="detail-card" id="cancellation">
+        <h3>📅 Cancellation Dates</h3>
+        <p>Sometimes a booked date opens up at short notice. When that happens:</p>
+        <ul class="info-list">
+          <li><span>The open date is announced on Instagram (<b>@skyloftbanquet_</b>)</span></li>
+          <li><span>It can be for the Main Hall or the Mini Hall, and it goes quickly</span></li>
+          <li><span>To grab one, call <b>0321 2312000</b> or WhatsApp <b>+92 300 8250426</b> with your guest count</span></li>
+          <li><span>Planning months ahead instead? Premium dates sell before they ever become cancellations — check yours early with the form below</span></li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="contact-strip">
+      <h3>Contact Skyloft Directly</h3>
+      <p>All the information is on this page — contact us only when you are ready to confirm a date or a quote, or if your question is not answered in the FAQs below.</p>
+      <div class="contact-lines">
+        <a href="tel:+923212312000">📞 Call: 0321 2312000</a>
+        <a href="https://wa.me/923008250426" target="_blank" rel="noopener">📲 WhatsApp: +92 300 8250426</a>
+        <a href="mailto:skyloftdha8@gmail.com">✉️ skyloftdha8@gmail.com</a>
+        <a href="https://instagram.com/skyloftbanquet_" target="_blank" rel="noopener">📸 @skyloftbanquet_</a>
+        <a href="https://facebook.com/skyloftbanquet" target="_blank" rel="noopener">📘 Facebook</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -863,7 +1033,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
     <div class="about-copy">
       <span class="eyebrow">🎉 About Us</span>
       <h2>Two Halls, One Address,<br><span class="orange">Every Celebration</span></h2>
-      <p>From the first welcome to the last farewell, Skyloft Banquet at The Place, Khayaban-e-Shaheen, DHA Phase 8 (adjacent to Moin Khan Academy) hosts weddings and celebrations of every size — a rooftop setting with covered and open areas, and a wheelchair-accessible entrance. The main hall (350–400 guests, as listed on their page — confirm on enquiry) carries the full celebration, while the mini hall keeps smaller gatherings warm and personal; its capacity is shared on enquiry. Real hall photos and packages will replace the concept images on this page.</p>
+      <p>From the first welcome to the last farewell, Skyloft Banquet at The Place, Khayaban-e-Shaheen, DHA Phase 8 (adjacent to Moin Khan Academy) hosts weddings and celebrations of every size — a rooftop setting with covered and open areas, and a wheelchair-accessible entrance. The main hall (350–400 guests, as listed on their page — confirm on enquiry) carries the full celebration, while the mini hall keeps smaller gatherings warm and personal — share your guest count in the booking form below and we confirm the fit. Real hall photos and packages will replace the concept images on this page.</p>
       <div class="feature-grid">
         <div class="feature"><span class="f-emoji">🏛️</span><h3>Main Hall</h3><p>The full celebration — stage, guests and every moment in between.</p></div>
         <div class="feature"><span class="f-emoji">🕊️</span><h3>Mini Hall</h3><p>Intimate gatherings that feel close and personal.</p></div>
@@ -915,34 +1085,34 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         </figure>
         <div class="faq-cta">
           <h3>Still planning your evening?</h3>
-          <p>Call or WhatsApp us — share your date and guest count and we will reply with availability.</p>
+          <p>Everything is in the Details section above — or call us and share your date and guest count.</p>
           <a class="btn" href="tel:+923212312000">📞 Call: 0321 2312000</a>
         </div>
       </div>
       <div class="faq-list" id="faq-list">
         <div class="faq-item open">
           <button class="faq-q" type="button" aria-expanded="true">How do I check if my date is available?<span class="plus">+</span></button>
-          <div class="faq-a">Send your event date, preferred hall and expected guest count on WhatsApp at +92 300 8250426 — or use the Book Your Date form below and it opens WhatsApp with everything already written.</div>
+          <div class="faq-a">Use the Book Your Date form below — name, phone, date, guests, hall and event type — and it opens WhatsApp with everything already written, so we can confirm availability. Prefer to talk? Call 0321 2312000, or email skyloftdha8@gmail.com.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">We are planning a walima months ahead — when should we enquire?<span class="plus">+</span></button>
-          <div class="faq-a">As early as you can. Premium weekend and wedding-season dates are taken months ahead, so send your date enquiry on WhatsApp while you are still comparing DHA venues — we reply with availability, the right hall for your guest count and package details, so Skyloft stays on your shortlist.</div>
+          <div class="faq-a">As early as you can. Premium weekend and wedding-season dates are taken months ahead. Compare the halls, capacities and packages in the Details section above while you shortlist DHA venues, then send the booking form below to confirm your date — premium dates sell before they become cancellations.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Do you ever have cancellation dates available at short notice?<span class="plus">+</span></button>
-          <div class="faq-a">Sometimes a booked date opens up. We announce these on Instagram, and they go quickly — message us on WhatsApp at +92 300 8250426 and we will tell you which newly opened dates are available for the Main Hall or Mini Hall.</div>
+          <div class="faq-a">Sometimes a booked date opens up. It is announced on Instagram (@skyloftbanquet_) and goes quickly — see “Cancellation Dates” in the Details section above for exactly how it works. To grab an open date, call 0321 2312000 or WhatsApp +92 300 8250426 with your guest count.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">What is the difference between the Main Hall and Mini Hall?<span class="plus">+</span></button>
-          <div class="faq-a">The Main Hall is for grand celebrations like weddings and walima (350–400 guests, as listed on their page — confirm on enquiry), while the Mini Hall suits intimate gatherings like nikkah and close-family events, with its capacity shared on enquiry. Share your guest count and we will guide you to the right hall.</div>
+          <div class="faq-a">The Main Hall is for grand celebrations like weddings and walima (350–400 guests), while the Mini Hall suits intimate gatherings like nikkah, mehndi and close-family events. Both are at the same DHA Phase 8 address and can be booked together as the Full Venue. The full comparison is in the Details section above — share your guest count in the booking form and we confirm the right fit.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">What do the packages include, and what are the prices?<span class="plus">+</span></button>
-          <div class="faq-a">Packages are shared on WhatsApp so they can be matched to your date, hall, decor and catering choices. Message us with your date and guest count and we will send the options.</div>
+          <div class="faq-a">Everything a package is built from is listed in the Details section above: your hall (Main, Mini or both), decor &amp; stage styling, and catering menu planning. There is no single fixed price — your quote depends on your date, hall, guest count, decor level and catering choices. Share those in the booking form below and the reply is your actual quote.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Can decor and catering be arranged with the hall?<span class="plus">+</span></button>
-          <div class="faq-a">Yes — decor and catering can be planned around your theme, menu and guest count as part of your evening. Tell us what you have in mind when you enquire.</div>
+          <div class="faq-a">Yes — decor (stage, entrance and tables styled to your colours and theme) and catering (a menu planned around your guests and occasion) are part of how every package is built. Note your theme and menu wishes in the booking form below.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Where is Skyloft Banquet located?<span class="plus">+</span></button>
@@ -950,7 +1120,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Are the photos on this page of the real halls?<span class="plus">+</span></button>
-          <div class="faq-a">This is a concept design, so the photos are labelled concept images. Skyloft's real hall photos will replace them, and real photos can be shared with you on WhatsApp in the meantime.</div>
+          <div class="faq-a">This is a concept design, so the photos are labelled concept images. Skyloft's real hall and event photos will replace them in the gallery above.</div>
         </div>
       </div>
     </div>
@@ -986,7 +1156,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
     <div class="sec-head">
       <span class="eyebrow">🪑 Reservations</span>
       <h2>Book Your <span class="orange">Date</span></h2>
-      <p>Fill this in and we will confirm on WhatsApp — no advance needed just to enquire.</p>
+      <p>You have seen the halls, packages and steps above — this form is only the final confirmation. No advance is needed just to enquire.</p>
     </div>
     <div class="book-card">
       <div class="book-photo">
@@ -998,7 +1168,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
       </div>
       <form class="book-form" id="book-form" novalidate>
         <h3>Reserve your spot</h3>
-        <p>Your enquiry opens in WhatsApp, ready to send to Skyloft Banquet.</p>
+        <p>Your enquiry opens in WhatsApp, ready to send — we reply confirming your date and final quote.</p>
         <div class="form-grid">
           <div class="field">
             <label for="f-name">Your Name *</label>
@@ -1064,7 +1234,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
         </div>
         <div class="info-card">
           <span class="i-emoji">🕐</span>
-          <div><h3>Opening Hours</h3><p>Open daily 6:00 AM – 11:30 PM. Wheelchair-accessible entrance. Send your date, hall and guest count — we reply with availability on WhatsApp.</p></div>
+          <div><h3>Opening Hours</h3><p>Open daily 6:00 AM – 11:30 PM. Rooftop setting with covered and open areas, and a wheelchair-accessible entrance.</p></div>
         </div>
         <div class="info-card">
           <span class="i-emoji">📞</span>
@@ -1094,11 +1264,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
           <span><b>Skyloft</b><small>KARACHI · BANQUET</small></span>
         </a>
         <p class="footer-tag">Main Hall and Mini Hall for weddings and celebrations at The Place, Khayaban-e-Shaheen, DHA Phase 8, Karachi — open daily 6:00 AM – 11:30 PM, rated 4.4 ★ from 135 Google reviews.</p>
-        <form class="join-row" id="join-form">
-          <label for="join-email" style="position:absolute;left:-9999px">Your email for package updates</label>
-          <input id="join-email" type="email" placeholder="Your email for packages">
-          <button type="submit">Join</button>
-        </form>
+        <p class="footer-info">Halls, capacities, packages and booking steps are all on this page — start with <a href="#details">All the Details</a>, then <a href="#book">check your date</a>.</p>
       </div>
       <div>
         <h4>Quick Links</h4>
@@ -1108,6 +1274,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
           <li><a href="#packages">Packages</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#details">All Details</a></li>
         </ul>
       </div>
       <div>
@@ -1116,7 +1283,7 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
           <li><a href="#faqs">FAQs</a></li>
           <li><a href="#book">Book Your Date</a></li>
           <li><a href="#location">Location</a></li>
-          <li><a href="https://wa.me/923008250426" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li><a href="#cancellation">Cancellation Dates</a></li>
         </ul>
       </div>
       <div>
@@ -1288,14 +1455,6 @@ footer h4{color:#fff;font-size:17px;font-weight:800;margin-bottom:20px}
     window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(message), "_blank", "noopener");
   });
 
-  /* footer join -> WhatsApp */
-  document.getElementById("join-form").addEventListener("submit", function (e) {
-    e.preventDefault();
-    var email = document.getElementById("join-email").value.trim();
-    var message = "Assalamualaikum, please share Skyloft Banquet package details." +
-      (email ? "\n\nMy email: " + email : "");
-    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(message), "_blank", "noopener");
-  });
 
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
